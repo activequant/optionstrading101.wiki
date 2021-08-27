@@ -1,24 +1,26 @@
  # Get option chain 
-1. Underlying needs to be defined -> contract definition
-2. Get option chain for that underlying
+* Underlying needs to be defined -> contract definition -> need to pick instrument. 
+* Get option chain for that underlying
 
 ![](https://raw.githubusercontent.com/activequant/optionstrading101/main/images/image001.png)
 
-3. Data will come back like this
+* Data will come back like this
 ![](https://raw.githubusercontent.com/activequant/optionstrading101/main/images/image002.png)
+
+* For every incoming definition, create instrument in DB (check if not there already) and also store underlying ID 
 
 # Request market data snapshots 
 
-4. Then request market data for underlying
-5. Then construct contracts and for every contract, request market data.
+* Then request market data for underlying instrument, so we have a ref point
+* Then construct contracts for expiries and strikes and for every contract, request market data 
 
 ![](https://raw.githubusercontent.com/activequant/optionstrading101/main/images/image004.jpg)
 
  # Process further in infra. 
 
-6. Per incoming snapshot - send out a quote ..
-7. Another component listens on the quote channel.
-8. For every incoming quote, it checks if it's for an option instrument. If so, it checks if it has an underlying price. If so, it calculates greeks and Implied Vol.
-9. Publishes full option data as a new container into some kafka channel
-10. Vue.js frontend listens on kafka channel 
-11. Need a recorder for this option data …
+* Per incoming snapshot - send out a quote ..
+* Another component listens on the quote channel.
+* For every incoming quote, it checks if it's for an option instrument. If so, it checks if it has an underlying price. If so, it calculates greeks and Implied Vol.
+* Publishes full option data as a new container into some kafka channel
+* Vue.js frontend listens on kafka channel 
+* Need a recorder for this option data …
