@@ -12,7 +12,7 @@
 4. Then request market data for underlying
 5. Then construct contracts and for every contract, request market data.
 
-![](https://raw.githubusercontent.com/activequant/optionstrading101/main/images/image003.png)
+![](https://raw.githubusercontent.com/activequant/optionstrading101/main/images/image003.jpg)
 
  # Process further in infra. 
 
