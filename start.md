@@ -12,7 +12,7 @@
 # Request market data snapshots 
 
 * Then request market data for underlying instrument, so we have a ref point
-* Then construct contracts for expiries and strikes and for every contract, request market data 
+* Then construct contracts for expiries and strikes and for every contract, request market data, ensure to set snapshot to True, so we don't have a feed but only a single snapshot.
 
 ![](https://raw.githubusercontent.com/activequant/optionstrading101/main/images/image004.jpg)
 
